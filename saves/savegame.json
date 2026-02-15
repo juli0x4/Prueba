@@ -1,0 +1,59 @@
+{
+  "level_file": "nivel_1.json",
+  "player_pos": [
+    1,
+    3
+  ],
+  "player_dir": [
+    0,
+    1
+  ],
+  "dragons": [
+    {
+      "type": "A",
+      "pos": [
+        4,
+        13
+      ]
+    },
+    {
+      "type": "B",
+      "pos": [
+        1,
+        9
+      ]
+    },
+    {
+      "type": "C",
+      "pos": [
+        1,
+        7
+      ]
+    }
+  ],
+  "keys_remaining": [
+    [
+      1,
+      13
+    ],
+    [
+      2,
+      1
+    ],
+    [
+      8,
+      1
+    ],
+    [
+      8,
+      13
+    ]
+  ],
+  "keys_collected": 0,
+  "door_position": [
+    5,
+    12
+  ],
+  "game_over": false,
+  "victory": false
+}

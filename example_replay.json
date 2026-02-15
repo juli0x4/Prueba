@@ -1,0 +1,62 @@
+[
+  {
+    "turn": 1,
+    "player_pos": [
+      2,
+      3
+    ],
+    "player_dir": "RIGHT",
+    "dragons": {
+      "A": [
+        5,
+        1
+      ],
+      "B": [
+        7,
+        4
+      ],
+      "C": [
+        3,
+        6
+      ]
+    },
+    "keys_remaining": [
+      [
+        1,
+        1
+      ],
+      [
+        4,
+        5
+      ]
+    ]
+  },
+  {
+    "turn": 2,
+    "player_pos": [
+      2,
+      4
+    ],
+    "player_dir": "RIGHT",
+    "dragons": {
+      "A": [
+        4,
+        1
+      ],
+      "B": [
+        6,
+        4
+      ],
+      "C": [
+        3,
+        5
+      ]
+    },
+    "keys_remaining": [
+      [
+        4,
+        5
+      ]
+    ]
+  }
+]
